@@ -1,0 +1,5 @@
+- Warnung- und Error-Codes analysieren
+- Shortcuts (Shortcut-Exzess-Kata)
+- eigene Resharper-Config
+- Snippets, File-Templates
+- Refactoring-Kata
